@@ -1,0 +1,21 @@
+# 2AM Notes
+
+> Study notes and written answers to previous-year questions for MCA students.
+
+2AM Notes is a study-notes site for students, made for late-night revision. It has MCA subjects such as Java Programming, Software Testing and QA, Research Methodology, Machine Learning Techniques and Power BI. Some subjects are still being written. It is an independent project and not an official university site. It is free and needs no sign-in.
+Built by Ritesh Dhekane, a full-stack developer in Pune (https://ritesh-dhekane.github.io/).
+
+## Features
+
+- Notes and written answers to previous-year questions, organised by subject
+- Search across the notes
+- Read-aloud for notes
+- Can be installed on a phone
+
+## Links
+
+- [Open the site](https://ritesh-dhekane.github.io/2am-notes/): subjects and notes
+
+## Author
+
+- [Ritesh Dhekane](https://ritesh-dhekane.github.io/): portfolio
